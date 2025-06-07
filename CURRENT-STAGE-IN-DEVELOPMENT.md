@@ -1,3 +1,10 @@
+# Project Overview
+
+    * Docker:
+        * Database Container: _contact-form-mongo_
+        * Backend App: **_is still local_**
+        * Frontend App: **_is still local_**
+
 ### _**Current Step**_
 - Finished app locally
 
